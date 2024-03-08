@@ -12,6 +12,7 @@ test("Create user", async ({ request, baseURL }) => {
             "Accept": "application/json"
         }
     });
+    //Adding text here
     expect(_response.status()).toBe(201);
     expect(_response.ok()).toBeTruthy();
     console.log(await _response.json());
